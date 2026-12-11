@@ -1,0 +1,14 @@
+merge mean of two units: passed
+repeated unit counted once: passed
+merge max: passed
+hybrid mapping: passed
+minmax: passed
+pearson linear = 1: passed
+pearson reversed = -1: passed
+tie at the fifth value passes: passed
+outsider above the fifth value fails: passed
+missing printed occupation fails: passed
+parser rows: passed
+parser codes: passed
+parser labels: passed
+ALL: passed

@@ -1,0 +1,28 @@
+Table 1 against the paper (frozen choices: {"sample": "per_measure", "merge": "mean", "hybrid": true, "sml_file": "occ_sml", "norm_sample": "own", "mean_rule": "complete", "fo_map": "map", "fo_broad": "expand", "gmyrek_score": "score_2025", "eloundou": "human_beta_all", "wage": "a_median"})
+
+measure                           N      ours   printed    ratio within 4 percent
+Frey and Osborne (2017)         744   -0.5771   -0.5576    1.035 yes
+Brynjolfsson et al. (2018)      753   -0.0521   -0.0741    0.704 no
+Webb (2020)                     753    0.3012    0.2704    1.114 no
+Felten et al. (2018)            764    0.5475    0.5375    1.019 yes
+Eloundou et al. (2024)          762    0.4548    0.4243    1.072 no
+Septiandri et al. (2024)        732    0.1351    0.1787    0.756 no
+Gmyrek et al. (2023)            799    0.3266    0.2811    1.162 no
+Mean normalised measures        707    0.2540    0.3043    0.835 no
+
+Match rule (plan, to confirm): Mean normalised measure within 4 percent of 0.3043 (0.2921 to 0.3165), same sign. Ours 0.2540: MISS.
+Pairs within 4 percent: 2 of 8.
+Signs as printed: 8 of 8.
+
+Block check before Table 1 (out/table2_check.txt): with the frozen choices, 5 of 8 Table 2 columns pass
+(Frey and Osborne, Webb, Eloundou, Septiandri, Gmyrek); 38 of 40 printed values are matched. SML and Felten
+each keep one occupation above the fifth printed value that Table 2 omits (Morticians 3.89; Judges 1.50).
+The mean column matches 3 of 5 printed values (Data Entry Keyers 0.77 against 0.76, Computer Programmers
+0.74 against 0.73): the construction of the main output was not pinned by Table 2.
+
+Diagnostics (out/diagnostics.csv, never the match): the mean normalised correlation lies between 0.2148
+(Gmyrek 2023 scores) and 0.2723 (employment weights) across all recorded variants; none reaches 0.2921.
+One reading of "Five distinct exposure measures" (TXT line 1140), the mean without Frey and Osborne and SML,
+fails Table 2's mean column (0 of 5) and was not carried to Table 1 (out/five_measure_check.txt).
+Stars: SML r = -0.0521 on 753 occupations gives p = 0.15 (no star); the paper prints two stars.
+Verdict: the chain runs and the main output misses (level 5).

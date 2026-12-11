@@ -1,0 +1,118 @@
+Table 2 codes against OEWS May 2021 titles:
+  frey_osborne 43-9021 | printed: Data Entry Keyers | OEWS: Data Entry Keyers
+  frey_osborne 13-2053 | printed: Insurance Underwriters | OEWS: Insurance Underwriters
+  frey_osborne 25-4031 | printed: Library Technicians | OEWS: Library Technicians
+  frey_osborne 13-2082 | printed: Tax Preparers | OEWS: Tax Preparers
+  frey_osborne 41-9041 | printed: Telemarketers | OEWS: Telemarketers
+  sml 39-6012 | printed: Concierges | OEWS: Concierges
+  sml 17-3013 | printed: Mechanical Drafters | OEWS: Mechanical Drafters
+  sml 43-4011 | printed: Brokerage Clerks | OEWS: Brokerage Clerks
+  sml 43-3041 | printed: Gambling Cage Workers | OEWS: Gambling Cage Workers
+  sml 43-9071 | printed: Office Machine Operators, Except Computer | OEWS: Office Machine Operators, Except Computer
+  webb 17-2121 | printed: Marine Engineers and Naval Architects | OEWS: Marine Engineers and Naval Architects
+  webb 51-8031 | printed: Water and Wastewater Treatment Plant and System Operators | OEWS: Water and Wastewater Treatment Plant and System Operators
+  webb 19-2011 | printed: Astronomers | OEWS: Astronomers
+  webb 19-2012 | printed: Physicists | OEWS: Physicists
+  webb 19-2021 | printed: Atmospheric and Space Scientists | OEWS: Atmospheric and Space Scientists
+  felten 29-9092 | printed: Genetic Counselors | OEWS: Genetic Counselors
+  felten 13-2061 | printed: Financial Examiners | OEWS: Financial Examiners
+  felten 15-2011 | printed: Actuaries | OEWS: Actuaries
+  felten 13-2031 | printed: Budget Analysts | OEWS: Budget Analysts
+  felten 43-3061 | printed: Procurement Clerks | OEWS: Procurement Clerks
+  eloundou 19-3022 | printed: Survey Researchers | OEWS: Survey Researchers
+  eloundou 27-3091 | printed: Interpreters and Translators | OEWS: Interpreters and Translators
+  eloundou 27-3031 | printed: Public Relations Specialists | OEWS: Public Relations Specialists
+  eloundou 27-3043 | printed: Writers and Authors | OEWS: Writers and Authors
+  eloundou 19-1011 | printed: Animal Scientists | OEWS: Animal Scientists
+  septiandri 29-2031 | printed: Cardiovascular Technologists and Technicians | OEWS: Cardiovascular Technologists and Technicians
+  septiandri 27-4014 | printed: Sound Engineering Technicians | OEWS: Sound Engineering Technicians
+  septiandri 29-2033 | printed: Nuclear Medicine Technologists | OEWS: Nuclear Medicine Technologists
+  septiandri 53-2021 | printed: Air Traffic Controllers | OEWS: Air Traffic Controllers
+  septiandri 29-2035 | printed: Magnetic Resonance Imaging Technologists | OEWS: Magnetic Resonance Imaging Technologists
+  gmyrek 43-9021 | printed: Data Entry Keyers | OEWS: Data Entry Keyers
+  gmyrek 43-9022 | printed: Word Processors and Typists | OEWS: Word Processors and Typists
+  gmyrek 43-3021 | printed: Billing and Posting Clerks | OEWS: Billing and Posting Clerks
+  gmyrek 43-4141 | printed: New Accounts Clerks | OEWS: New Accounts Clerks
+  gmyrek 43-4131 | printed: Loan Interviewers and Clerks | OEWS: Loan Interviewers and Clerks
+  mean_norm 43-9021 | printed: Data Entry Keyers | OEWS: Data Entry Keyers
+  mean_norm 19-2021 | printed: Atmospheric and Space Scientists | OEWS: Atmospheric and Space Scientists
+  mean_norm 13-2041 | printed: Credit Analysts | OEWS: Credit Analysts
+  mean_norm 15-1251 | printed: Computer Programmers | OEWS: Computer Programmers
+  mean_norm 43-5032 | printed: Dispatchers, Except Police, Fire, and Ambulance | OEWS: Dispatchers, Except Police, Fire, and Ambulance
+
+Eloundou et al. variants (default switches otherwise): column pass, printed matched, others above
+  human_alpha_all              pass=False matched=0 above=0  ['19-3022:0.75', '27-3091:0.76', '27-3031:0.67', '27-3043:0.67', '19-1011:0.67']
+  human_beta_all               pass=True matched=5 above=0  ['19-3022:0.84', '27-3091:0.82', '27-3031:0.81', '27-3043:0.79', '19-1011:0.78']
+  human_zeta_all               pass=False matched=0 above=108  ['19-3022:0.94', '27-3091:0.88', '27-3031:0.94', '27-3043:0.91', '19-1011:0.89']
+  gpt4_alpha_all               pass=False matched=0 above=12  ['19-3022:0.25', '27-3091:0.88', '27-3031:0.22', '27-3043:0.81', '19-1011:0.11']
+  gpt4_beta_all                pass=False matched=0 above=17  ['19-3022:0.62', '27-3091:0.88', '27-3031:0.58', '27-3043:0.88', '19-1011:0.5']
+  gpt4_zeta_all                pass=False matched=0 above=225  ['19-3022:1.0', '27-3091:0.88', '27-3031:0.94', '27-3043:0.94', '19-1011:0.89']
+  occlevel_dv_rating_alpha     pass=False matched=0 above=13  ['19-3022:0.25', '27-3091:0.88', '27-3031:0.24', '27-3043:0.81', '19-1011:0.12']
+  occlevel_dv_rating_beta      pass=False matched=0 above=20  ['19-3022:0.62', '27-3091:0.88', '27-3031:0.59', '27-3043:0.88', '19-1011:0.53']
+  occlevel_dv_rating_gamma     pass=False matched=0 above=223  ['19-3022:1.0', '27-3091:0.88', '27-3031:0.94', '27-3043:0.94', '19-1011:0.94']
+  occlevel_human_rating_alpha  pass=False matched=0 above=0  ['19-3022:0.75', '27-3091:0.8', '27-3031:0.64', '27-3043:0.64', '19-1011:0.75']
+  occlevel_human_rating_beta   pass=False matched=1 above=1  ['19-3022:0.84', '27-3091:0.84', '27-3031:0.79', '27-3043:0.77', '19-1011:0.84']
+  occlevel_human_rating_gamma  pass=False matched=0 above=108  ['19-3022:0.94', '27-3091:0.88', '27-3031:0.94', '27-3043:0.91', '19-1011:0.94']
+
+Gmyrek et al. score columns (per_measure sample): column pass, printed matched, others above
+  score_2023                   pass=False matched=1 above=20  ['43-9021:0.7', '43-9022:0.77', '43-3021:0.69', '43-4141:0.66', '43-4131:0.66']
+  score_2025                   pass=True matched=5 above=0  ['43-9021:0.7', '43-9022:0.65', '43-3021:0.64', '43-4141:0.64', '43-4131:0.64']
+  predicted_score_2025_gpt4o   pass=False matched=0 above=0  ['43-9021:0.68', '43-9022:0.61', '43-3021:0.57', '43-4141:0.59', '43-4131:0.59']
+  predicted_score_2025_gemini  pass=False matched=0 above=7  ['43-9021:0.72', '43-9022:0.69', '43-3021:0.71', '43-4141:0.69', '43-4131:0.69']
+
+Grid of 256 switch combinations; best: {'sample': 'per_measure', 'merge': 'mean', 'hybrid': True, 'sml_file': 'occ_sml', 'norm_sample': 'own', 'mean_rule': 'complete', 'fo_map': 'map', 'gmyrek_score': 'score_2025'}
+  columns passed 5 of 8, entries matched 38 of 40
+  eligible combinations (no printed occupation lost): 128 of 256
+  eligible combinations reaching that score: 8 (tie broken by the plan's defaults)
+
+Detail for the best combination (code: ours vs printed; others above the fifth value):
+  frey_osborne pass=True
+    43-9021 ours=0.99 printed=0.99 ok
+    13-2053 ours=0.99 printed=0.99 ok
+    25-4031 ours=0.99 printed=0.99 ok
+    13-2082 ours=0.99 printed=0.99 ok
+    41-9041 ours=0.99 printed=0.99 ok
+  sml pass=False
+    39-6012 ours=3.9 printed=3.90 ok
+    17-3013 ours=3.9 printed=3.90 ok
+    43-4011 ours=3.78 printed=3.78 ok
+    43-3041 ours=3.77 printed=3.77 ok
+    43-9071 ours=3.74 printed=3.74 ok
+    above: 39-4031 Morticians, Undertakers, and Funeral Arrangers = 3.89
+  webb pass=True
+    17-2121 ours=100.0 printed=100.00 ok
+    51-8031 ours=100.0 printed=100.00 ok
+    19-2011 ours=100.0 printed=100.00 ok
+    19-2012 ours=100.0 printed=100.00 ok
+    19-2021 ours=100.0 printed=100.00 ok
+  felten pass=False
+    29-9092 ours=1.53 printed=1.53 ok
+    13-2061 ours=1.53 printed=1.53 ok
+    15-2011 ours=1.52 printed=1.52 ok
+    13-2031 ours=1.5 printed=1.50 ok
+    43-3061 ours=1.49 printed=1.49 ok
+    above: 23-1023 Judges, Magistrate Judges, and Magistrates = 1.50
+  eloundou pass=True
+    19-3022 ours=0.84 printed=0.84 ok
+    27-3091 ours=0.82 printed=0.82 ok
+    27-3031 ours=0.81 printed=0.81 ok
+    27-3043 ours=0.79 printed=0.79 ok
+    19-1011 ours=0.78 printed=0.78 ok
+  septiandri pass=True
+    29-2031 ours=0.64 printed=0.64 ok
+    27-4014 ours=0.57 printed=0.57 ok
+    29-2033 ours=0.53 printed=0.53 ok
+    53-2021 ours=0.52 printed=0.52 ok
+    29-2035 ours=0.52 printed=0.52 ok
+  gmyrek pass=True
+    43-9021 ours=0.7 printed=0.70 ok
+    43-9022 ours=0.65 printed=0.65 ok
+    43-3021 ours=0.64 printed=0.64 ok
+    43-4141 ours=0.64 printed=0.64 ok
+    43-4131 ours=0.64 printed=0.64 ok
+  mean_norm pass=False
+    43-9021 ours=0.77 printed=0.76 MISS
+    19-2021 ours=0.75 printed=0.75 ok
+    13-2041 ours=0.75 printed=0.75 ok
+    15-1251 ours=0.74 printed=0.73 MISS
+    43-5032 ours=0.73 printed=0.73 ok

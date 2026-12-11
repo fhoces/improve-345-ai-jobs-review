@@ -1,0 +1,8 @@
+Five-measure mean (no Frey and Osborne, no SML), tested after Table 1 was seen, Table 2 mean column:
+  pass=False matched=0 of 5, others above the fifth value=6
+  43-9021 ours=0.72 printed=0.76 MISS
+  19-2021 ours=0.8 printed=0.75 MISS
+  13-2041 ours=0.7 printed=0.75 MISS
+  15-1251 ours=0.81 printed=0.73 MISS
+  43-5032 ours=0.67 printed=0.73 MISS
+  fails Table 2: not carried to Table 1

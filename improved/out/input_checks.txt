@@ -1,0 +1,10 @@
+Frey and Osborne appendix parsed: 702 rows, ranks 1 to 702 each once: True, probabilities in 0..1: True, training labels: 70
+  against Eloundou et al.'s autoScores.csv: 653 codes in both, equal to two decimals: 653
+OEWS May 2021 national detailed rows: 831; median wage missing ('*' or '#'): 24
+frey_osborne source units   702 -> OEWS codes  767, with a median wage  744
+sml          source units   964 -> OEWS codes  774, with a median wage  753
+webb         source units   963 -> OEWS codes  774, with a median wage  753
+felten       source units   774 -> OEWS codes  787, with a median wage  764
+eloundou     source units   923 -> OEWS codes  785, with a median wage  762
+septiandri   source units   759 -> OEWS codes  750, with a median wage  732
+gmyrek       source units   427 -> OEWS codes  824, with a median wage  799

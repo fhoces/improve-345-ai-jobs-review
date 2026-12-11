@@ -1,0 +1,13 @@
+{
+ "sample": "per_measure",
+ "merge": "mean",
+ "hybrid": true,
+ "sml_file": "occ_sml",
+ "norm_sample": "own",
+ "mean_rule": "complete",
+ "fo_map": "map",
+ "fo_broad": "expand",
+ "gmyrek_score": "score_2025",
+ "eloundou": "human_beta_all",
+ "wage": "a_median"
+}
