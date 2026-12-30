@@ -5,8 +5,8 @@
 | Study | AI and jobs. A review of theory, estimates, and evidence |
 | Authors | R. Maria del Rio-Chanona, Ekkehard Ernst, Rossana Merola, Daniel Samaan and Ole Teutloff, 2025 |
 | Version used | arXiv 2509.15265, version 1 (22 September 2025) |
-| Census score before | 3 of 7: method described in detail, no code or data published (scored on Table 1) |
-| Census score after | 5 of 7: the whole chain runs from public files and does not match; marks "our code", "public files of the measures' authors and BLS, prepared by us", "Frey and Osborne parsed from their printed appendix", "the SML file from a copy in another package", "the Gmyrek 2025 index in place of the cited 2023 scores" |
+| Census score before | 2 of 6: method described in detail, no code or data published (scored on Table 1) |
+| Census score after | 4 of 6: the whole chain runs from public files and does not match; marks "our code", "public files of the measures' authors and BLS, prepared by us", "Frey and Osborne parsed from their printed appendix", "the SML file from a copy in another package", "the Gmyrek 2025 index in place of the cited 2023 scores" |
 | Date | 10 December 2026 |
 | Done by | Claude Opus 5.5 (search, plan, code and checks), under the census project's improvement protocol |
 | Cost | 9.71 dollars at list prices (search, plan, code and checks) |
@@ -15,7 +15,7 @@
 Table 1 of this review correlates the log median wage of US occupations with seven AI exposure measures and their mean.
 The authors published no code or data, but every input is public. This repository rebuilds the table. All eight signs
 agree; two of the eight correlations fall within 4 percent of the printed ones; the mean measure, the table's summary,
-comes out at 0.254 against the printed 0.304. The study moves from 3 to 5 of 7.
+comes out at 0.254 against the printed 0.304. The study moves from 2 to 4 of 6.
 
 ## 2. What the authors published
 The paper only. See `original/README.md`.
